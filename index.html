@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblical Connections: The Word of God & Spiritual Warfare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-dark: #121212;
+            --secondary-dark: #1e1e1e;
+            --tertiary-dark: #2a2a2a;
+            --text-primary: #f5f5f5;
+            --text-secondary: #b0b0b0;
+            --accent-gold: #d4af37;
+            --accent-red: #8b0000;
+            --accent-blue: #1a3a52;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            background-color: var(--primary-dark);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            text-align: center;
+            margin-bottom: 1.5rem;
+            color: var(--accent-gold);
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            border-bottom: 2px solid var(--accent-gold);
+            padding-bottom: 0.5rem;
+            margin-top: 2rem;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            color: var(--accent-gold);
+            margin-top: 1.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background-color: var(--secondary-dark);
+            padding: 1.5rem 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--accent-gold);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-gold);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(26, 58, 82, 0.8), rgba(139, 0, 0, 0.8)), url('https://picsum.photos/seed/bible/1600/800.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 6rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        section {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .infographic-container {
+            background-color: var(--secondary-dark);
+            border-radius: 10px;
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .connection-diagram {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 2rem 0;
+            position: relative;
+        }
+
+        .scripture-box {
+            background-color: var(--tertiary-dark);
+            border: 2px solid var(--accent-gold);
+            border-radius: 8px;
+            padding: 1.5rem;
+            width: 45%;
+            position: relative;
+            z-index: 2;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .scripture-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.2);
+        }
+
+        .scripture-box h3 {
+            margin-top: 0;
+            color: var(--accent-gold);
+        }
+
+        .connection-line {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 10%;
+            height: 2px;
+            background-color: var(--accent-gold);
+            z-index: 1;
+        }
+
+        .connection-point {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+            background-color: var(--accent-gold);
+            border-radius: 50%;
+            z-index: 3;
+        }
+
+        .connection-point.left {
+            left: 45%;
+        }
+
+        .connection-point.right {
+            right: 45%;
+        }
+
+        .connection-details {
+            background-color: var(--tertiary-dark);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .connection-details h4 {
+            color: var(--accent-gold);
+            margin-bottom: 1rem;
+        }
+
+        .connection-details ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .connection-details li {
+            margin-bottom: 0.8rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .connection-details li:before {
+            content: "•";
+            color: var(--accent-gold);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .tabs {
+            display: flex;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid var(--tertiary-dark);
+        }
+
+        .tab {
+            padding: 0.8rem 1.5rem;
+            cursor: pointer;
+            background-color: transparent;
+            border: none;
+            color: var(--text-secondary);
+            font-size: 1rem;
+            font-weight: 600;
+            transition: color 0.3s, border-bottom 0.3s;
+            border-bottom: 3px solid transparent;
+        }
+
+        .tab.active {
+            color: var(--accent-gold);
+            border-bottom: 3px solid var(--accent-gold);
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.5s;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+        }
+
+        .comparison-table th, .comparison-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--tertiary-dark);
+        }
+
+        .comparison-table th {
+            background-color: var(--accent-blue);
+            color: var(--text-primary);
+        }
+
+        .comparison-table tr:nth-child(even) {
+            background-color: var(--tertiary-dark);
+        }
+
+        .comparison-table tr:hover {
+            background-color: rgba(212, 175, 55, 0.1);
+        }
+
+        .seed-soil-visual {
+            display: flex;
+            justify-content: space-between;
+            margin: 2rem 0;
+        }
+
+        .soil-type {
+            width: 23%;
+            text-align: center;
+            padding: 1rem;
+            background-color: var(--tertiary-dark);
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .soil-type:hover {
+            transform: translateY(-5px);
+        }
+
+        .soil-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--accent-gold);
+        }
+
+        .talent-visual {
+            display: flex;
+            justify-content: space-around;
+            margin: 2rem 0;
+        }
+
+        .talent {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: var(--tertiary-dark);
+            border-radius: 8px;
+            width: 30%;
+            transition: transform 0.3s;
+        }
+
+        .talent:hover {
+            transform: translateY(-5px);
+        }
+
+        .talent-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .talent.five .talent-icon {
+            color: #4CAF50;
+        }
+
+        .talent.two .talent-icon {
+            color: #2196F3;
+        }
+
+        .talent.one .talent-icon {
+            color: #F44336;
+        }
+
+        .highlight-box {
+            background-color: rgba(212, 175, 55, 0.1);
+            border-left: 4px solid var(--accent-gold);
+            padding: 1rem 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .highlight-box p {
+            font-style: italic;
+        }
+
+        footer {
+            background-color: var(--secondary-dark);
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .reference {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-top: 1rem;
+        }
+
+        .reference a {
+            color: var(--accent-gold);
+            text-decoration: none;
+        }
+
+        .reference a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .connection-diagram {
+                flex-direction: column;
+            }
+
+            .scripture-box {
+                width: 100%;
+                margin-bottom: 1rem;
+            }
+
+            .connection-line {
+                display: none;
+            }
+
+            .seed-soil-visual {
+                flex-direction: column;
+            }
+
+            .soil-type {
+                width: 100%;
+                margin-bottom: 1rem;
+            }
+
+            .talent-visual {
+                flex-direction: column;
+            }
+
+            .talent {
+                width: 100%;
+                margin-bottom: 1rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">Biblical Connections</a>
+            <ul class="nav-links">
+                <li><a href="#matthew4-13">Matthew 4 & 13</a></li>
+                <li><a href="#matthew13-25">Matthew 13 & 25</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>The Word of God & Spiritual Warfare</h1>
+            <p>Exploring the profound relationships between biblical passages that reveal the centrality of God's Word in spiritual life and warfare</p>
+        </div>
+    </section>
+
+    <section id="matthew4-13">
+        <div class="container">
+            <div class="section-title">
+                <h2>The Relationship Between Matthew 13:1-12 and Matthew 4:1-11</h2>
+                <p>These two passages reveal a profound connection centered on the Word of God and spiritual warfare</p>
+            </div>
+
+            <div class="infographic-container">
+                <div class="connection-diagram">
+                    <div class="scripture-box">
+                        <h3>Matthew 4:1-11</h3>
+                        <p>Jesus' Temptation in the Wilderness</p>
+                        <p>Jesus defeats Satan three times by wielding the Word of God as His weapon, responding "It is written..."</p>
+                    </div>
+                    <div class="connection-line"></div>
+                    <div class="connection-point left"></div>
+                    <div class="connection-point right"></div>
+                    <div class="scripture-box">
+                        <h3>Matthew 13:1-12</h3>
+                        <p>Parable of the Sower</p>
+                        <p>The seed represents "the word of the kingdom" and what happens when it encounters different heart conditions</p>
+                    </div>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" onclick="openTab(event, 'word')">The Central Role of God's Word</button>
+                    <button class="tab" onclick="openTab(event, 'satan')">Satan's Strategy</button>
+                    <button class="tab" onclick="openTab(event, 'settings')">Wilderness & Hard-Hearted Soil</button>
+                    <button class="tab" onclick="openTab(event, 'outcomes')">Contrasting Outcomes</button>
+                    <button class="tab" onclick="openTab(event, 'understanding')">Understanding Scripture</button>
+                    <button class="tab" onclick="openTab(event, 'battle')">Battle for Hearts</button>
+                </div>
+
+                <div id="word" class="tab-content active">
+                    <div class="connection-details">
+                        <h4>The Central Role of God's Word</h4>
+                        <ul>
+                            <li><strong>Matthew 4:1-11</strong>: Jesus defeats Satan by wielding the Word of God as His weapon, responding "It is written..."</li>
+                            <li><strong>Matthew 13:1-12</strong>: The seed represents "the word of the kingdom" and the parable is about what happens when God's Word encounters different heart conditions</li>
+                            <li><strong>Connection</strong>: In Matthew 4, Jesus uses the Word as a weapon against Satan. In Matthew 13, Jesus explains what the Word is—the seed that brings Kingdom life when properly received</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div id="satan" class="tab-content">
+                    <div class="connection-details">
+                        <h4>Satan's Strategy: Attacking the Word</h4>
+                        <ul>
+                            <li><strong>Matthew 4:1-11</strong>: Satan attempts to misuse Scripture by quoting Psalm 91:11-12 out of context and tries to distort God's Word to deceive Jesus</li>
+                            <li><strong>Matthew 13:19</strong>: "When anyone hears the word of the kingdom and does not understand it, the evil one comes and snatches away what was sown in his heart"</li>
+                            <li><strong>Connection</strong>: Both passages reveal Satan's consistent strategy—he either twists God's Word (Matthew 4) or steals it away (Matthew 13)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div id="settings" class="tab-content">
+                    <div class="connection-details">
+                        <h4>The Wilderness and the Hard-Hearted Soil: Similar Settings</h4>
+                        <ul>
+                            <li><strong>Matthew 4</strong>: Jesus is in the wilderness—a barren, difficult place, physically weakened and vulnerable</li>
+                            <li><strong>Matthew 13:19</strong>: The first soil is "by the wayside"—hard ground where the seed cannot penetrate, representing hearts hardened by sin</li>
+                            <li><strong>Connection</strong>: The wilderness where Jesus was tempted mirrors the hard, unreceptive soil. Both represent hostile environments for God's Word</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div id="outcomes" class="tab-content">
+                    <div class="connection-details">
+                        <h4>Contrasting Outcomes: Victory vs. Defeat</h4>
+                        <ul>
+                            <li><strong>Matthew 4</strong>: Jesus succeeds where Israel failed, demonstrating perfect obedience and reliance on Scripture</li>
+                            <li><strong>Matthew 13</strong>: Three soils fail; only one succeeds. Only the "good soil" receives the Word properly and bears fruit</li>
+                            <li><strong>Connection</strong>: Matthew 4 shows us what success looks like—total dependence on God's Word. Matthew 13 warns us what failure looks like—allowing Satan to steal the Word</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div id="understanding" class="tab-content">
+                    <div class="connection-details">
+                        <h4>Understanding and Application of Scripture</h4>
+                        <ul>
+                            <li><strong>Matthew 4</strong>: Jesus doesn't just quote Scripture; He understands and applies it correctly, countering Satan's misquotation with proper interpretation</li>
+                            <li><strong>Matthew 13:11-12</strong>: "To you it has been given to know the secrets of the kingdom of heaven" - understanding is crucial for spiritual fruitfulness</li>
+                            <li><strong>Connection</strong>: Both passages emphasize that merely knowing Bible verses isn't enough. Jesus models understanding Scripture and teaches that understanding determines spiritual fruitfulness</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div id="battle" class="tab-content">
+                    <div class="connection-details">
+                        <h4>The Battle for Hearts and Minds</h4>
+                        <ul>
+                            <li><strong>Matthew 4</strong>: The battlefield is Jesus' mind and will—will He obey the Word or yield to temptation?</li>
+                            <li><strong>Matthew 13</strong>: The battlefield is the human heart—the soil where the seed falls</li>
+                            <li><strong>Connection</strong>: Both passages reveal that spiritual warfare is primarily about the Word taking root in hearts. Satan fights to prevent this; Jesus models how to defend against it</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <p>"The Core Message: Matthew 4 shows us Jesus' victory through His perfect reliance on Scripture, establishing Him as the model for overcoming temptation. Matthew 13 shows us our challenge—will we receive and retain God's Word like good soil?"</p>
+                </div>
+
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Matthew 4:1-11</th>
+                            <th>Matthew 13:1-12</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Jesus demonstrates how to use God's Word as a weapon</td>
+                            <td>Jesus explains what God's Word is (the seed) and how it works</td>
+                        </tr>
+                        <tr>
+                            <td>Satan tries to twist the Word</td>
+                            <td>Satan tries to steal the Word</td>
+                        </tr>
+                        <tr>
+                            <td>The wilderness—hostile environment for testing</td>
+                            <td>The hard soil—hostile environment for seed</td>
+                        </tr>
+                        <tr>
+                            <td>Jesus models perfect reception of God's Word</td>
+                            <td>The parable shows various levels of reception</td>
+                        </tr>
+                        <tr>
+                            <td>Victory through Scripture dependence</td>
+                            <td>Fruitfulness through Word reception</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="matthew13-25">
+        <div class="container">
+            <div class="section-title">
+                <h2>The Relationship Between Matthew 13:1-12 and Matthew 25:14-30</h2>
+                <p>These passages share profound thematic connections about spiritual responsibility, receptivity to God's truth, and faithful stewardship</p>
+            </div>
+
+            <div class="infographic-container">
+                <div class="connection-diagram">
+                    <div class="scripture-box">
+                        <h3>Matthew 13:1-12</h3>
+                        <p>Parable of the Sower</p>
+                        <p>Focuses on reception: How people receive God's Word based on the condition of their hearts</p>
+                    </div>
+                    <div class="connection-line"></div>
+                    <div class="connection-point left"></div>
+                    <div class="connection-point right"></div>
+                    <div class="scripture-box">
+                        <h3>Matthew 25:14-30</h3>
+                        <p>Parable of the Talents</p>
+                        <p>Focuses on response: What people do with what they've been given</p>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <p>Both passages contain the same fundamental principle: "Whoever has will be given more, and they will have an abundance. Whoever does not have, even what they have will be taken from them."</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" onclick="openTab2(event, 'principle')">Spiritual Economics</button>
+                    <button class="tab" onclick="openTab2(event, 'receptivity')">Receptivity and Response</button>
+                    <button class="tab" onclick="openTab2(event, 'progressive')">Progressive Responsibility</button>
+                    <button class="tab" onclick="openTab2(event, 'accountability')">Accountability</button>
+                    <button class="tab" onclick="openTab2(event, 'stewardship')">Kingdom Stewardship</button>
+                </div>
+
+                <div id="principle" class="tab-content active">
+                    <div class="connection-details">
+                        <h4>Shared Principle of Spiritual Economics</h4>
+                        <ul>
+                            <li><strong>Matthew 13:12</strong>: "Whoever has will be given more, and they will have an abundance. Whoever does not have, even what they have will be taken from them."</li>
+                            <li><strong>Matthew 25:29</strong>: "For whoever has will be given more, and they will have an abundance. Whoever does not have, even what they have will be taken from them."</li>
+                            <li><strong>Connection</strong>: This principle operates as a spiritual law throughout Jesus' teaching about the Kingdom of God</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div id="receptivity" class="tab-content">
+                    <div class="connection-details">
+                        <h4>The Theme of Receptivity and Response</h4>
+                        <ul>
+                            <li><strong>Matthew 13:1-12</strong>: Focuses on reception—how people receive God's Word based on the condition of their hearts</li>
+                            <li><strong>Matthew 25:14-30</strong>: Focuses on response—what people do with what they've been given</li>
+                            <li><strong>Connection</strong>: Together they form a complete picture: Receive faithfully → Respond faithfully → Be rewarded abundantly</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div id="progressive" class="tab-content">
+                    <div class="connection-details">
+                        <h4>Progressive Responsibility</h4>
+                        <ul>
+                            <li><strong>In Matthew 13</strong>: Those who understand a little will receive more understanding; those who understand "the secrets of the kingdom" gain increasing insight</li>
+                            <li><strong>In Matthew 25</strong>: Those who faithfully use what they're given receive more responsibility and resources; the unfaithful lose even their initial opportunity</li>
+                            <li><strong>Connection</strong>: Both passages teach that spiritual growth and blessing are progressive rather than static</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div id="accountability" class="tab-content">
+                    <div class="connection-details">
+                        <h4>Accountability and Judgment</h4>
+                        <ul>
+                            <li><strong>Matthew 13:10-15</strong>: Explains why Jesus speaks in parables—those who refuse to see and hear become increasingly hardened</li>
+                            <li><strong>Matthew 25:30</strong>: Shows severe judgment for the unfaithful servant who was "cast into outer darkness"</li>
+                            <li><strong>Connection</strong>: The hardened hearts in Matthew 13 parallel the fearful, inactive servant in Matthew 25</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div id="stewardship" class="tab-content">
+                    <div class="connection-details">
+                        <h4>The Context of Kingdom Stewardship</h4>
+                        <ul>
+                            <li><strong>Matthew 13:1-12</strong>: Establishes that understanding God's kingdom requires an open, receptive heart and active engagement with the Word</li>
+                            <li><strong>Matthew 25:14-30</strong>: Demonstrates that living in God's kingdom requires active stewardship of what God entrusts to us</li>
+                            <li><strong>Connection</strong>: In Matthew 13:11-12, Jesus tells His disciples they have been given understanding, creating an expectation that they bear responsibility to use it faithfully—precisely what Matthew 25 addresses</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="seed-soil-visual">
+                    <div class="soil-type">
+                        <div class="soil-icon"><i class="fas fa-road"></i></div>
+                        <h4>Wayside Soil</h4>
+                        <p>Hard ground where the seed cannot penetrate</p>
+                    </div>
+                    <div class="soil-type">
+                        <div class="soil-icon"><i class="fas fa-mountain"></i></div>
+                        <h4>Rocky Soil</h4>
+                        <p>Shallow ground with no depth for roots</p>
+                    </div>
+                    <div class="soil-type">
+                        <div class="soil-icon"><i class="fas fa-seedling"></i></div>
+                        <h4>Thorny Soil</h4>
+                        <p>Good soil choked by thorns and weeds</p>
+                    </div>
+                    <div class="soil-type">
+                        <div class="soil-icon"><i class="fas fa-tree"></i></div>
+                        <h4>Good Soil</h4>
+                        <p>Receptive soil that produces fruit</p>
+                    </div>
+                </div>
+
+                <div class="talent-visual">
+                    <div class="talent five">
+                        <div class="talent-icon"><i class="fas fa-coins"></i></div>
+                        <h4>Five Talents</h4>
+                        <p>Faithful servant who invested and doubled what he received</p>
+                    </div>
+                    <div class="talent two">
+                        <div class="talent-icon"><i class="fas fa-coins"></i></div>
+                        <h4>Two Talents</h4>
+                        <p>Faithful servant who invested and doubled what he received</p>
+                    </div>
+                    <div class="talent one">
+                        <div class="talent-icon"><i class="fas fa-coins"></i></div>
+                        <h4>One Talent</h4>
+                        <p>Fearful servant who buried what he received</p>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <p>Matthew 13 answers the question: "Who receives spiritual understanding?" Matthew 25 answers the follow-up question: "What should we do with what we've received?"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Biblical Connections. All rights reserved.</p>
+            <p class="reference">Reference: <a href="https://enduringword.com/bible-commentary/matthew-4/" target="_blank">Enduring Word Bible Commentary</a></p>
+        </div>
+    </footer>
+
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("tab");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+
+        function openTab2(evt, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("tab");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.transform = 'translateY(0)';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.infographic-container').forEach(el => {
+            el.style.opacity = 0;
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
